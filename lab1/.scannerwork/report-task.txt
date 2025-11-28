@@ -1,0 +1,6 @@
+projectKey=hotel
+serverUrl=http://localhost:9000
+serverVersion=25.11.0.114957
+dashboardUrl=http://localhost:9000/dashboard?id=hotel
+ceTaskId=822297b7-d07a-4367-a446-5218850457ac
+ceTaskUrl=http://localhost:9000/api/ce/task?id=822297b7-d07a-4367-a446-5218850457ac
