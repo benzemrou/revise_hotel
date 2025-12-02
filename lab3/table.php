@@ -15,7 +15,7 @@
 <body>
 <div class="input-two">
     <h1>reservation</h1>
-    <button class="return"><a href="reservations.php" class="retur">reteurn</a></button>
+    <button class="return"><a href="reservation-client.php" class="retur">reteurn</a></button>
 
     <table id="tables">
         <thead>
