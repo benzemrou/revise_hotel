@@ -1,0 +1,79 @@
+body{
+    background-color: black;
+}
+h1{
+    text-align: center;
+    color: rgb(246, 246, 246);
+    font-size: 60px;
+    font-family: serif;
+}
+
+.input-one{
+    border-color: aqua;
+    width: 50%;
+}
+
+.tout{
+    display: flex;
+    justify-content: center;
+}
+
+.input-one input{
+    display: flex;
+    margin-top: 30px;
+    width: 100%;
+    text-align: center; 
+    height: 35px;
+    box-shadow: 1px 1px 3px black, 0 0 25px rgb(184, 184, 184), 0 0 5px rgb(151, 151, 151);
+}   
+
+#chanmbre{
+    display: flex;
+    margin-top: 30px;
+    width: 100%;
+    text-align: center; 
+    height: 35px;
+    box-shadow: 1px 1px 3px black, 0 0 25px rgb(184, 184, 184), 0 0 5px rgb(151, 151, 151);
+}   
+
+#type{
+    display: flex;
+    margin-top: 30px;
+    width: 100%;
+    text-align: center; 
+    height: 35px;
+    box-shadow: 1px 1px 3px black, 0 0 25px rgb(184, 184, 184), 0 0 5px rgb(151, 151, 151);
+}   
+
+.buton-one{
+    display: flex;
+    margin-left: 25%;
+    gap:15%;
+    margin-top: 7%;
+    
+}
+.buton-one button{
+    width: 70%;
+    height: 40px;
+    color: rgb(29, 29, 29);
+    box-shadow: 1px 2px 3px black, 0 0 25px rgb(255, 255, 255), 0 0 5px rgb(242, 255, 0);
+    background-color: aqua;
+
+}
+.buton-one button:hover{
+    background-color: rgb(17, 255, 0);
+}
+
+#depart{
+    
+    padding-left:40%;
+    width: 60%;
+}
+#fin{
+    
+    padding-left:40%;
+    width: 60%;
+}
+#file-cart{
+    margin-left:40%;
+}

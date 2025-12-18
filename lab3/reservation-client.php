@@ -12,7 +12,7 @@ $pdo = new PDO('mysql:host=localhost;dbname=hotel','root','');
         if(!empty($nom)&& !empty($prenom)&& !empty($telephone)&& !empty($cin)&& !empty($adresse)){
             $sqlState = $pdo->prepare('INSERT INTO `client` VALUES(null,?,?,?,?,?)');
             $sqlState->execute([$nom,$prenom,$telephone,$cin,$adresse,]);
-            header("location: reservations.php");
+            header("location: list_guest.php");
 
         }
         else{
@@ -30,88 +30,10 @@ $pdo = new PDO('mysql:host=localhost;dbname=hotel','root','');
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-    <style>
-        *{
-            box-sizing:border-box;
-        }
-        h1{
-            text-align: center;
-        }
-        .input-one{
-            border-color: aqua;
-
-            /* background-color: red; */
-            
-            width: 40%;
-        
-        }
-        .tout{
-            display: flex;
-            justify-content: center;
-        }
-        .input-one input{
-            display: flex;
-            margin-top: 20px;
-            width: 100%;
-            text-align: center;
-            
-            height: 20px;
-            
-        
-        }
-        #chanmbre{
-            display: flex;
-            margin-top: 20px;
-            width: 100%;
-            text-align: center;
-            
-            height: 20px;
-        }
-        #type{
-            display: flex;
-            margin-top: 20px;
-            width: 100%;
-            text-align: center;
-            
-            height: 20px;
-        }
-        .buton-one{
-            display: flex;
-            margin-left: 33%;
-            gap:15%;
-            margin-top: 4%;
-            
-        }
-        .buton-one button{
-            width: 50%;
-            height: 40px;
-            color: rgb(29, 29, 29);
-            box-shadow: 1px 2px 3px black, 0 0 25px rgb(255, 255, 255), 0 0 5px rgb(242, 255, 0);
-            background-color: aqua;
-
-        }
-        .buton-one button:hover{
-            background-color: rgb(17, 255, 0);
-        }
-
-        #depart{
-            
-            padding-left:40%;
-        }
-        #fin{
-            
-            padding-left:40%;
-        }
-        #file-cart{
-            margin-left:40%;
-        }
-    
-
-    </style>
+    <link rel="stylesheet" href="css_client.css">
 </head>
 <body>
-    <form action="" method="post">   
+    <form action="" method="post" id="form">   
     <div class="container-one">
         <div class="content-one">
             <h1>Reservation</h1>

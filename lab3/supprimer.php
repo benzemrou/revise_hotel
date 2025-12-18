@@ -2,9 +2,9 @@
 if (isset($_GET['id'])) {
     $id = $_GET['id'];
     $pdo = new PDO('mysql:host=localhost;dbname=hotel','root','');
-    $sqlState = $pdo->prepare('DELETE FROM reservation WHERE num=?');
+    $sqlState = $pdo->prepare('DELETE FROM client WHERE id=?');
     $sqlState->execute([$id]);
-    header('location: table.php');
+    header('location: list_guest.php');
     exit;
 }
 ?>
