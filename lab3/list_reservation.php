@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="styletwo.css">
+    <link rel="stylesheet" href="list_guest.css">
     
     <style>
         
@@ -20,7 +19,6 @@
     <table id="tables">
         <thead>
             <tr>
-                <th>num</th>
                 <th>visiteur</th>
                 <th>nom complet</th>
                 <th>numero de telephone</th>
@@ -51,8 +49,8 @@
   
                 ?>
                     <tr>
-                        <td style="background-color:  rgba(224, 255, 206, 1);"><?= $produit['num'] ?></td>
-                        <td><?= $produit['visiteur'] ?></td>        
+                        <td style="background-color:  rgba(224, 255, 206, 1);"><?= $produit['visiteur'] ?></td>
+                              
                         <td><?= $clients ? $clients['nom'] . ' ' . $clients['prenom'] : '' ?></td>
                         <td><?= $clients ? $clients['telephone'] : '' ?></td>
                         <td><?= $produit['chambre'] ?></td>
@@ -61,7 +59,7 @@
                         <td><?= $produit['depart'] ?></td>
                         <td><?= $produit['prixnuit'] ?></td>
                         <td><?= $produit['total'] ?></td>
-                        <td><a href="supprimer.php?id=<?= $produit['num']?>" class="supp">Supprimer</a>
+                        <td><a href="supprimer_reservation.php?id=<?= $produit['num']?>" class="supp">Supprimer</a>
                         <a href="modifier.php?id=<?= $produit['num']?>" class="supp">Modifier</a></td>
                     
                         

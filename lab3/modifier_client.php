@@ -11,6 +11,7 @@
 $pdo = new PDO('mysql:host=localhost;dbname=hotel','root','');
 
     if(isset($_POST['ajouter'])){
+        $id = $_POST['id'];
         $nom = $_POST['nom'];
         $prenom = $_POST['prenom'];
         $telephone = $_POST['telephone'];
@@ -19,10 +20,9 @@ $pdo = new PDO('mysql:host=localhost;dbname=hotel','root','');
 
 
         if(!empty($nom)&& !empty($prenom)&& !empty($telephone)&& !empty($cin)&& !empty($adresse)){
-            $sqlState = $pdo->prepare('UPDATE client SET nom=?,prenome=?,telephone=?
-            ,cin/passeport=?,adrese=? WHERE id=?');
-            $sqlState->execute([$nom,$prenom,$telephone,$cin,$adresse,]);
-            header("location: list_guest.php");
+            $sqlState = $pdo->prepare('UPDATE client SET nom=?,prenom=?,telephone=?,cin_passeport=?,adresse=? WHERE id=?');
+            $sqlState->execute([$nom,$prenom,$telephone,$cin,$adresse,$id]);
+            header("location: list_client.php");
 
         }
         else{
@@ -40,7 +40,7 @@ $pdo = new PDO('mysql:host=localhost;dbname=hotel','root','');
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="css_client.css">
+    <link rel="stylesheet" href="style_client.css">
 </head>
 <body>
     <form action="" method="post" id="form">   
@@ -49,10 +49,11 @@ $pdo = new PDO('mysql:host=localhost;dbname=hotel','root','');
             <h1>Reservation</h1>
                 <div class="tout">
                     <div class="input-one">
-                        <input type="text" id="visiteur" placeholder="nom" name="nom" value="<?= $client['id']?>" readonly>
+                        <input type="text" id="visiteur" placeholder="nom" name="id" value="<?= $client['id']?>" readonly>
+                        <input type="text" id="visiteur" placeholder="nom" name="nom" value="<?= $client['nom']?>">
                         <input type="text" id="passeport" placeholder="prenome" name="prenom" value="<?= $client? $client['nom'] . ' ' . $client['prenom'] : '' ?>">
                         <input type="tele" id="telephone" placeholder="telephone" name="telephone" value="<?= $client['telephone']?>">
-                        <input type="text" id="telephone" placeholder="Num passeport / CIN" name="cin" value="<?= $client['cin/passeport']?>">
+                        <input type="text" id="telephone" placeholder="Num passeport / CIN" name="cin" value="<?= $client['cin_passeport']?>">
                         <input type="text" id="telephone" placeholder="adresse" name="adresse" value="<?= $client['adresse']?>">
 
                        

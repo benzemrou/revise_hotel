@@ -12,7 +12,7 @@ $pdo = new PDO('mysql:host=localhost;dbname=hotel','root','');
         if(!empty($nom)&& !empty($prenom)&& !empty($telephone)&& !empty($cin)&& !empty($adresse)){
             $sqlState = $pdo->prepare('INSERT INTO `client` VALUES(null,?,?,?,?,?)');
             $sqlState->execute([$nom,$prenom,$telephone,$cin,$adresse,]);
-            header("location: list_guest.php");
+            header("location: list_client.php");
 
         }
         else{
@@ -30,13 +30,13 @@ $pdo = new PDO('mysql:host=localhost;dbname=hotel','root','');
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="css_client.css">
+    <link rel="stylesheet" href="style_client.css">
 </head>
 <body>
     <form action="" method="post" id="form">   
     <div class="container-one">
         <div class="content-one">
-            <h1>Reservation</h1>
+            <h1>Reservation Client</h1>
                 <div class="tout">
                     <div class="input-one">
                         <input type="text" id="visiteur" placeholder="nom" name="nom" >

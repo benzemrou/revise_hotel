@@ -40,10 +40,13 @@
                         <td style="background-color:  rgba(224, 255, 206, 1);"><?= $clients['id'] ?></td>      
                         <td><?= $clients ? $clients['nom'] . ' ' . $clients['prenom'] : '' ?></td>
                         <td><?= $clients ? $clients['telephone'] : '' ?></td>
-                        <td><?= $clients['cin/passeport'] ?></td>
+                        <td><?= $clients['cin_passeport'] ?></td>
                         <td><?= $clients['adresse'] ?></td>
-                        <td><a href="supprimer.php?id=<?= $clients['id']?>" class="supp">reserve</a> <a href="supprimer.php?id=<?= $clients['id']?>" class="supp">Supprimer</a>
-                        <a href="modifier_guest.php?id=<?= $clients['id']?>" class="supp">Modifier</a></td>  
+                        <td>
+                            <a href="reservation.php?client_id=<?= $clients['id'] ?>" class="supp">Compléter</a>
+                            <a href="supprimer_client.php?id=<?= $clients['id']?>" class="supp">Supprimer</a>
+                        <a href="modifier_client.php?id=<?= $clients['id']?>" class="supp">Modifier</a>
+                    </td>  
                     
                         
                     </tr>
